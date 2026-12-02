@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyinfra
-  version: "3.11.2"
+  version: "3.11.3"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pyinfra-${{ version }}.tar.gz
-  sha256: 5032e5f7a5c8c04d13bcfbef312cdad1c939a78009577ba4a729c71fb3565ef5
+  sha256: 7949c744c5fb5fee73d6c44bab8c1a50c92bc47190ad6b8989a034fc905137f9
 
 build:
   number: 0
