@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyinfra
-  version: "3.11.3"
+  version: "3.12.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pyinfra-${{ version }}.tar.gz
-  sha256: 7949c744c5fb5fee73d6c44bab8c1a50c92bc47190ad6b8989a034fc905137f9
+  sha256: 11964e7e71b4178f0862593940a9766520e1ad22e806652fc91b9e18f0847fe7
 
 build:
   number: 0
@@ -31,7 +31,7 @@ requirements:
     - gevent >=1.5
     - paramiko >=3.2,<6
     - jinja2 >3,<4
-    - python-dateutil >2,<4
+    - python-dateutil >2,<5
     - typeguard >=4,<5
     - distro >=1.6,<2
     - packaging >=16.1
